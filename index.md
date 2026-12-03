@@ -43,7 +43,7 @@ Section 3 presents a logic tree to categorize each entity with their associated 
 
 >TAB1: Third-Party Software category sample results ranked by number of replies, with named entities and problem states derived from subject lines.
 
-'''
+``` 
 .
 
 ├── Third-Party Software Category Search Results
@@ -82,7 +82,7 @@ Section 3 presents a logic tree to categorize each entity with their associated 
 
 └── Zoom
 
-'''
+``` 
 
 >DIA1: Relationships between named entities and problem states, derived from the third-party software category sample, organized according to the smaller of the two sets.
 
@@ -125,7 +125,7 @@ Section 3 presents a logic tree to categorize each entity with their associated 
 **Solution**: Installation/updating/removal is the most common problem category with the most listed entities.
 LibreOffice, Musescore, Openshot 3.0, UnityHub, and DeLinuxCo.
 
-'''
+``` 
 .
 
 ├── Third-Party Software Entity Search Results
@@ -160,6 +160,6 @@ LibreOffice, Musescore, Openshot 3.0, UnityHub, and DeLinuxCo.
 
 └── VSCodium
 
- '''
+ ``` 
  
 >DIA1: Relationships between named entities and problem states, derived from the third-party software entity sample, organized according to the smaller of the two sets.
